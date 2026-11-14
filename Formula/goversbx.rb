@@ -6,8 +6,8 @@
 class Goversbx < Formula
   desc "Human-approved outbound network access for agents in Docker Sandboxes"
   homepage "https://github.com/fabian-dot-run/goversbx"
-  url "https://github.com/fabian-dot-run/goversbx/releases/download/v0.4.0/goversbx-0.4.0-darwin-arm64.tar.gz"
-  sha256 "9a574cf663ada5513520a778bc61d7e653073b15d9d3881c2160be32cb746b8f"
+  url "https://github.com/fabian-dot-run/goversbx/releases/download/v0.6.0/goversbx-0.6.0-darwin-arm64.tar.gz"
+  sha256 "ef3b799cdf163b5323695bed48bf7aa0d459a24b8d66dc0a4b4b95b4cd543f6d"
 
   depends_on arch: :arm64
   depends_on :macos
@@ -39,11 +39,13 @@ class Goversbx < Formula
       or only when needed:       goversbx start
 
       Admin UI (approve/deny requests): http://127.0.0.1:8788
-      New sandbox with the kit:         goversbx run claude ~/my-project
-                                        (--goversbx-kit pi|omp|opencode for other agents)
-      Standard hosts of a project:      <workspace>/.goversbx/network.yaml (one approval per sandbox)
+      Start working in a project:       cd ~/my-project && goversbx run
+                                        (needs sbx 0.51 or newer; the first run asks for your default
+                                        agent and adds the goversbx kit to ~/.sbxenv.yaml - remove
+                                        that entry by hand if you uninstall)
+      Everything else is sbx:           goversbx ls, goversbx policy log, goversbx sbx stop <name>
 
-      What changed in 0.4.0: https://github.com/fabian-dot-run/goversbx/releases/tag/v0.4.0
+      What changed in 0.6.0: https://github.com/fabian-dot-run/goversbx/releases/tag/v0.6.0
       After an upgrade, restart the daemon: brew services restart goversbx (or goversbx stop && goversbx start)
     EOS
   end

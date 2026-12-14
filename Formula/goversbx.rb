@@ -6,8 +6,8 @@
 class Goversbx < Formula
   desc "Human-approved outbound network access for agents in Docker Sandboxes"
   homepage "https://github.com/fabian-dot-run/goversbx"
-  url "https://github.com/fabian-dot-run/goversbx/releases/download/v0.6.0/goversbx-0.6.0-darwin-arm64.tar.gz"
-  sha256 "ef3b799cdf163b5323695bed48bf7aa0d459a24b8d66dc0a4b4b95b4cd543f6d"
+  url "https://github.com/fabian-dot-run/goversbx/releases/download/v0.8.0/goversbx-0.8.0-darwin-arm64.tar.gz"
+  sha256 "0a99b6e0a33edd58c65deeb29d8919d034789c5a498a12fad67c87ebd2e7d078"
 
   depends_on arch: :arm64
   depends_on :macos
@@ -45,7 +45,7 @@ class Goversbx < Formula
                                         that entry by hand if you uninstall)
       Everything else is sbx:           goversbx ls, goversbx policy log, goversbx sbx stop <name>
 
-      What changed in 0.6.0: https://github.com/fabian-dot-run/goversbx/releases/tag/v0.6.0
+      What changed in 0.8.0: https://github.com/fabian-dot-run/goversbx/releases/tag/v0.8.0
       After an upgrade, restart the daemon: brew services restart goversbx (or goversbx stop && goversbx start)
     EOS
   end
